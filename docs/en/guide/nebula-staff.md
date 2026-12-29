@@ -21,17 +21,22 @@ For more about Modular Avatar, see the [official docs](https://modular-avatar.na
 
 ## 📦 Packages
 
-The gimmicks are identical across all packages. They differ only in the staff design and whether the amethyst color is included.
+The gimmicks are identical across all packages, including the new effects added in version 2.00. Packages differ in their staff designs and whether the amethyst color is included.
 
 - **Digital Full Package** — all designs + amethyst color included
 - **Digital Tradition Pack** — traditional design
 - **Digital Modern Pack** — modern design
+- **Moon Pack** — moon design
+
+Existing Full Package owners also receive the new staff design with the 2.00 update.
 
 ## 🧰 Requirements
 
+Recommended environment for version 2.00:
+
 - Unity 2022.3.22f1
-- VRChat Avatar SDK | ↑ 3.7.0
-- Modular Avatar | ↑ 1.9.15
+- VRChat Avatar SDK | ↑ 3.10.6
+- Modular Avatar | ↑ 1.19.0
 - The Nebula Staff prefab included in the package
 
 ::: warning Important notes

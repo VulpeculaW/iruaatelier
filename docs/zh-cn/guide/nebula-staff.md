@@ -21,17 +21,22 @@ order: 2
 
 ## 📦 套装构成
 
-所有套装的机关都是相同的。区别仅在于法杖的设计，以及是否包含紫水晶配色。
+所有套装的机关都是相同的，2.00版本新增的特效也可在所有套装中使用。各套装的区别在于法杖的设计及是否包含紫水晶配色。
 
 - **Digital Full Package** — 包含全部设计 + 紫水晶配色
 - **Digital Tradition Pack** — 传统设计
 - **Digital Modern Pack** — 现代设计
+- **Moon Pack** — 月亮主题设计
+
+已购买 Full Package 的用户也可通过2.00版本更新获得新的法杖设计。
 
 ## 🧰 需要准备
 
+2.00版本的推荐环境如下：
+
 - Unity 2022.3.22f1
-- VRChat Avatar SDK | ↑ 3.7.0
-- Modular Avatar | ↑ 1.9.15
+- VRChat Avatar SDK | ↑ 3.10.6
+- Modular Avatar | ↑ 1.19.0
 - 套装中附带的 Nebula Staff Prefab
 
 ::: warning 运行注意事项

@@ -21,17 +21,22 @@ Modular Avatar에 대한 자세한 내용은 [공식 문서](https://modular-ava
 
 ## 📦 패키지 구성
 
-모든 패키지의 기믹은 동일합니다. 지팡이의 디자인과 자수정 색상 포함 여부에만 차이가 있습니다.
+모든 패키지의 기믹은 동일하며, 2.00에서 추가된 연출도 모든 패키지에서 이용할 수 있습니다. 지팡이의 디자인과 자수정 색상 포함 여부에 차이가 있습니다.
 
 - **Digital Full Package** — 모든 디자인 + 자수정 색상 포함
 - **Digital Tradition Pack** — 전통 디자인
 - **Digital Modern Pack** — 모던 디자인
+- **Moon Pack** — 달 테마 디자인
+
+기존 Full Package 구매자도 2.00 업데이트로 새 지팡이 디자인을 이용할 수 있습니다.
 
 ## 🧰 준비물
 
+2.00의 권장 환경은 다음과 같습니다.
+
 - Unity 2022.3.22f1
-- VRChat Avatar SDK | ↑ 3.7.0
-- Modular Avatar | ↑ 1.9.15
+- VRChat Avatar SDK | ↑ 3.10.6
+- Modular Avatar | ↑ 1.19.0
 - 패키지에 포함된 Nebula Staff Prefab
 
 ::: warning 동작 주의사항

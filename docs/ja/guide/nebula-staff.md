@@ -21,17 +21,22 @@ Modular Avatar についての詳細は [公式ドキュメント](https://modul
 
 ## 📦 パッケージ構成
 
-すべてのパッケージのギミックは同じです。杖のデザインと、紫水晶の色が含まれるかどうかに違いがあります。
+すべてのパッケージのギミックは同じです。2.00で追加された演出も、すべてのパッケージでご利用いただけます。杖のデザインと、紫水晶の色が含まれるかどうかに違いがあります。
 
 - **Digital Full Package** — すべてのデザイン + 紫水晶の色を含む
 - **Digital Tradition Pack** — トラディションデザイン
 - **Digital Modern Pack** — モダンデザイン
+- **Moon Pack** — 月のデザイン
+
+既にFull Packageをご購入いただいた方も、2.00へのアップデートで新しい杖のデザインをご利用いただけます。
 
 ## 🧰 必要なもの
 
+2.00の推奨環境は以下のとおりです。
+
 - Unity 2022.3.22f1
-- VRChat Avatar SDK | ↑ 3.7.0
-- Modular Avatar | ↑ 1.9.15
+- VRChat Avatar SDK | ↑ 3.10.6
+- Modular Avatar | ↑ 1.19.0
 - パッケージに含まれる Nebula Staff Prefab
 
 ::: warning 動作に関する注意
